@@ -1,0 +1,292 @@
+{
+ "encoding": {
+  "ES_20261105": {
+   "fills_sampled": 200000,
+   "C": 183951,
+   "M": 11960,
+   "F": 281,
+   "other": 43,
+   "none": 3765
+  },
+  "NQ_20261125": {
+   "fills_sampled": 200000,
+   "C": 192004,
+   "M": 5389,
+   "F": 194,
+   "other": 437,
+   "none": 1976
+  }
+ },
+ "agg_vs_fill": {
+  "ES_20261105": {
+   "aggressor_events": 1253322,
+   "T_size_equals_F_size": 0.990933694613196,
+   "T_total": 3379489,
+   "F_total": 3413196
+  },
+  "NQ_20261125": {
+   "aggressor_events": 810690,
+   "T_size_equals_F_size": 0.9954828602795149,
+   "T_total": 1108181,
+   "F_total": 1116824
+  }
+ },
+ "volume": {
+  "ES_20261102": {
+   "mbo": 1518780,
+   "sierra": 1518780,
+   "diff_pct": 0.0
+  },
+  "ES_20261103": {
+   "mbo": 1050479,
+   "sierra": 1050479,
+   "diff_pct": 0.0
+  },
+  "ES_20261104": {
+   "mbo": 1611592,
+   "sierra": 1611592,
+   "diff_pct": 0.0
+  },
+  "ES_20261105": {
+   "mbo": 2886204,
+   "sierra": 2885454,
+   "diff_pct": 0.025992443476832414
+  },
+  "ES_20261106": {
+   "mbo": 1323406,
+   "sierra": 1323406,
+   "diff_pct": 0.0
+  },
+  "ES_20261109": {
+   "mbo": 1444967,
+   "sierra": 1444967,
+   "diff_pct": 0.0
+  },
+  "ES_20261110": {
+   "mbo": 1360247,
+   "sierra": 1360247,
+   "diff_pct": 0.0
+  },
+  "ES_20261111": {
+   "mbo": 1103792,
+   "sierra": 1103792,
+   "diff_pct": 0.0
+  },
+  "ES_20261112": {
+   "mbo": 1343260,
+   "sierra": 1343260,
+   "diff_pct": 0.0
+  },
+  "ES_20261113": {
+   "mbo": 1526989,
+   "sierra": 1526847,
+   "diff_pct": 0.009300211481569535
+  },
+  "ES_20261118": {
+   "mbo": 1641266,
+   "sierra": 1641266,
+   "diff_pct": 0.0
+  },
+  "ES_20261119": {
+   "mbo": 2101921,
+   "sierra": 2101894,
+   "diff_pct": 0.0012845557387765512
+  },
+  "ES_20261120": {
+   "mbo": 2263426,
+   "sierra": 2263426,
+   "diff_pct": 0.0
+  },
+  "ES_20261123": {
+   "mbo": 1538455,
+   "sierra": 1538455,
+   "diff_pct": 0.0
+  },
+  "ES_20261124": {
+   "mbo": 1199407,
+   "sierra": 1199407,
+   "diff_pct": 0.0
+  },
+  "ES_20261125": {
+   "mbo": 1617271,
+   "sierra": 1617168,
+   "diff_pct": 0.006369158924737566
+  },
+  "NQ_20261109": {
+   "mbo": 526348,
+   "sierra": 526348,
+   "diff_pct": 0.0
+  },
+  "NQ_20261110": {
+   "mbo": 485546,
+   "sierra": 485546,
+   "diff_pct": 0.0
+  },
+  "NQ_20261111": {
+   "mbo": 442915,
+   "sierra": 442915,
+   "diff_pct": 0.0
+  },
+  "NQ_20261112": {
+   "mbo": 498254,
+   "sierra": 498254,
+   "diff_pct": 0.0
+  },
+  "NQ_20261113": {
+   "mbo": 592283,
+   "sierra": 592269,
+   "diff_pct": 0.0023637907775014393
+  },
+  "NQ_20261123": {
+   "mbo": 740652,
+   "sierra": 740652,
+   "diff_pct": 0.0
+  },
+  "NQ_20261124": {
+   "mbo": 649083,
+   "sierra": 649083,
+   "diff_pct": 0.0
+  },
+  "NQ_20261125": {
+   "mbo": 851120,
+   "sierra": 851120,
+   "diff_pct": 0.0
+  }
+ },
+ "proxy": {
+  "ES": {
+   "groups3": 546180,
+   "groups3_with_stop": 51064,
+   "groups3_all_stop_event": 0,
+   "stop_events": 93318,
+   "stop_events_in_groups3": 51010,
+   "share_groups3_with_stop": 0.09349298765974587,
+   "share_stop_events_in_groups3": 0.5466255170492296
+  },
+  "NQ": {
+   "groups3": 108818,
+   "groups3_with_stop": 20258,
+   "groups3_all_stop_event": 0,
+   "stop_events": 52984,
+   "stop_events_in_groups3": 19887,
+   "share_groups3_with_stop": 0.186164053741109,
+   "share_stop_events_in_groups3": 0.37533972520006037
+  }
+ },
+ "break_fill_age": {
+  "ES": {
+   "brk": {
+    "fills": 262642,
+    "age_med_s": 0.123084513,
+    "age_gt60": 0.1077893101636448,
+    "age_lt1": 0.7325979850899704,
+    "size_med": 1.0,
+    "contracts": 330663
+   },
+   "ctl": {
+    "fills": 509906,
+    "age_med_s": 0.08286169,
+    "age_gt60": 0.10125003432005114,
+    "age_lt1": 0.7560040478048895,
+    "size_med": 1.0,
+    "contracts": 635585
+   }
+  },
+  "NQ": {
+   "brk": {
+    "fills": 12451,
+    "age_med_s": 0.05981367,
+    "age_gt60": 0.10946911894626937,
+    "age_lt1": 0.7776885390731668,
+    "size_med": 1.0,
+    "contracts": 13220
+   },
+   "ctl": {
+    "fills": 53970,
+    "age_med_s": 0.046970622000000004,
+    "age_gt60": 0.08853066518436169,
+    "age_lt1": 0.7826014452473596,
+    "size_med": 1.0,
+    "contracts": 57693
+   }
+  }
+ },
+ "stop_entry": {
+  "ES": {
+   "stops": 170844,
+   "entered_before_first_live_add_share": 0.0011589520264100584,
+   "upper_bound_med_s": 22.983426424999998,
+   "p10_s": 1.331439007,
+   "p90_s": 343.578576137,
+   "share_lt_10s": 0.34665916575835354,
+   "share_lt_60s": 0.679183807414179,
+   "share_gt_1h": 0.012909766417027062
+  },
+  "NQ": {
+   "stops": 81172,
+   "entered_before_first_live_add_share": 0.000776129699896516,
+   "upper_bound_med_s": 19.7339849,
+   "p10_s": 1.1787503088,
+   "p90_s": 258.4054033643999,
+   "share_lt_10s": 0.3660259650593646,
+   "share_lt_60s": 0.7151857377109815,
+   "share_gt_1h": 0.010245472142425625
+  }
+ },
+ "absorb_at_price": {
+  "ES": {
+   "stop_fills": 311319,
+   "stop_age_med_s": 48.88403708,
+   "stop_gt60": 0.4688663396708842,
+   "stop_lt1": 0.08112579058778938,
+   "all_fills": 20959074,
+   "all_age_med_s": 0.055293132,
+   "all_gt60": 0.030940823053537576,
+   "all_lt1": 0.8173350120334515
+  },
+  "NQ": {
+   "stop_fills": 148570,
+   "stop_age_med_s": 11.400097117,
+   "stop_gt60": 0.25964865046779295,
+   "stop_lt1": 0.2910479908460658,
+   "all_fills": 4543024,
+   "all_age_med_s": 0.021333917,
+   "all_gt60": 0.02364658430155773,
+   "all_lt1": 0.8729980295063376
+  }
+ },
+ "stop_share_at_events": {
+  "ES": {
+   "brk": {
+    "events": 533,
+    "stop_share_of_same_side_aggr_volume": 0.12878717687389976,
+    "per_event_share_med": 0.1,
+    "aggr_volume_med": 137.0,
+    "stop_qty_med": 12.0
+   },
+   "ctl": {
+    "events": 1034,
+    "stop_share_of_same_side_aggr_volume": 0.10089517668784626,
+    "per_event_share_med": 0.0625,
+    "aggr_volume_med": 137.5,
+    "stop_qty_med": 8.0
+   }
+  },
+  "NQ": {
+   "brk": {
+    "events": 268,
+    "stop_share_of_same_side_aggr_volume": 0.22375438061861955,
+    "per_event_share_med": 0.1505239192451174,
+    "aggr_volume_med": 64.0,
+    "stop_qty_med": 10.0
+   },
+   "ctl": {
+    "events": 1197,
+    "stop_share_of_same_side_aggr_volume": 0.16186666972277297,
+    "per_event_share_med": 0.09523809523809523,
+    "aggr_volume_med": 51.0,
+    "stop_qty_med": 5.0
+   }
+  }
+ }
+}

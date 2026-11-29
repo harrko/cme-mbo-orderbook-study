@@ -1,0 +1,72 @@
+{
+ "ES_20261105": {
+  "rth_trade_records": 1069647,
+  "rth_volume": 2886204,
+  "removals_cancel_share": 0.8467380205085558,
+  "near_touch_cancel_share": 0.8301598252961195,
+  "near_touch_removals": 12825817,
+  "large20_tracked": 5925,
+  "large20_any_fill": 3325,
+  "large20_fully_filled": 3070,
+  "large20_life_med_s": 0.414048386,
+  "large20_dist_med": 1.0,
+  "large20_size_med": 27.0,
+  "large20_within10_n": 4910,
+  "large20_within10_any_fill": 2960,
+  "large20_within10_life_med_s": 0.20338065300000002,
+  "ages": {
+   "fill_1lot_med_s": 0.033345737,
+   "fill_1lot_within1s": 0.8717287848089337,
+   "fill_20p_med_s": 0.718401591,
+   "fill_20p_gt60": 0.0732899022801303,
+   "fill_20p_n": 3070,
+   "canc_1lot_med_s": 0.013737947,
+   "canc_5_19_med_s": 0.054320651,
+   "canc_5_19_gt60": 0.032127173956567584,
+   "canc_20p_med_s": 0.199797806,
+   "canc_20p_gt60": 0.08686514886164623
+  },
+  "sierra_rule": {
+   "sample": 400000,
+   "true_fills_called_fill": 0.9679604486422668,
+   "true_cancels_called_fill": 0.16058271129304116,
+   "called_fill_that_were_fills": 0.5514414709814109,
+   "implied_cancel_share_by_rule": 0.7026475
+  }
+ },
+ "NQ_20261124": {
+  "rth_trade_records": 535307,
+  "rth_volume": 649083,
+  "removals_cancel_share": 0.9552966253816373,
+  "near_touch_cancel_share": 0.9483606746492803,
+  "near_touch_removals": 11745777,
+  "large20_tracked": 568,
+  "large20_any_fill": 389,
+  "large20_fully_filled": 386,
+  "large20_life_med_s": 4.917591276,
+  "large20_dist_med": 16.0,
+  "large20_size_med": 25.0,
+  "large20_within10_n": 244,
+  "large20_within10_any_fill": 220,
+  "large20_within10_life_med_s": 0.6755884560000001,
+  "ages": {
+   "fill_1lot_med_s": 0.015721186,
+   "fill_1lot_within1s": 0.8987136781295106,
+   "fill_20p_med_s": 1.93084192,
+   "fill_20p_gt60": 0.08549222797927461,
+   "fill_20p_n": 386,
+   "canc_1lot_med_s": 0.007147552,
+   "canc_5_19_med_s": 6.428435912,
+   "canc_5_19_gt60": 0.22409909909909909,
+   "canc_20p_med_s": 26.835342982,
+   "canc_20p_gt60": 0.38461538461538464
+  },
+  "sierra_rule": {
+   "sample": 400000,
+   "true_fills_called_fill": 0.9044717397562614,
+   "true_cancels_called_fill": 0.02562520110349775,
+   "called_fill_that_were_fills": 0.6598872825287919,
+   "implied_cancel_share_by_rule": 0.9285825
+  }
+ }
+}

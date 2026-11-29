@@ -1,0 +1,5 @@
+raw/
+*.dbn.zst
+*.npz
+__pycache__/
+*.pyc
