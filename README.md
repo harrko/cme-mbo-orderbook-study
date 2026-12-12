@@ -1,6 +1,6 @@
 # CME order-book study: E-mini S&P 500 and Nasdaq-100 futures (MBO)
 
-Rebuilds full-depth order books from CME market-by-order (MBO) data and studies how orders are placed, cancelled and filled: the same event-level data used to look for spoofing, layering and other order-book abuse.
+This project was created with Claude Code. It rebuilds full-depth order books from CME market-by-order (MBO) data and studies how orders are placed, cancelled and filled: the same event-level data used to look for spoofing, layering and other order-book abuse.
 
 - **Data:** Databento `GLBX.MDP3` `mbo` schema (CME MDP 3.0, nanosecond timestamps). ES December 2026 contract, 16 sessions; NQ December 2026, 8 sessions (November 2026).
 - **Raw data is not included.** It is licensed market data; buy it from Databento to reproduce.
